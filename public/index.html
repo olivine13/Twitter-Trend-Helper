@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AI 投资日报 Agent</title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <h1>AI 投资日报 Agent</h1>
+      <p class="desc">
+        聊天模式默认普通问答；当命中“日报/推特/KOL/抓取”等关键词时自动触发 Skill 流程。
+      </p>
+
+      <section class="tabs">
+        <button id="tabChat" class="tab-btn active" type="button">聊天模式</button>
+        <button id="tabDebug" class="tab-btn" type="button">开发调试</button>
+      </section>
+
+      <section id="chatPane" class="pane active">
+        <section class="panel">
+          <h2>聊天（面向非专业用户）</h2>
+          <div id="chat" class="chat"></div>
+          <form id="chatForm" class="chat-form">
+            <input id="modelInput" type="text" placeholder="模型名（可空）" />
+            <input id="messageInput" type="text" placeholder="输入消息，例如：帮我生成今天AI投资日报" />
+            <button id="sendBtn" type="submit">发送</button>
+          </form>
+        </section>
+      </section>
+
+      <section id="debugPane" class="pane">
+        <section class="controls">
+          <label>
+            日期（可选）
+            <input id="dateInput" type="date" />
+          </label>
+          <label>
+            邮箱（可选，覆盖 .env 的 EMAIL_TO）
+            <input id="toInput" type="text" placeholder="a@xx.com,b@yy.com" />
+          </label>
+          <div class="btn-row">
+            <button id="fetchBtn" type="button">测试抓取数据</button>
+            <button id="buildBtn" type="button">测试整理成日报</button>
+            <button id="emailBtn" type="button">发送日报到邮箱</button>
+          </div>
+        </section>
+
+        <section class="panel">
+          <h2>调试日志</h2>
+          <pre id="log" class="log"></pre>
+        </section>
+
+        <section class="panel">
+          <h2>日报内容预览</h2>
+          <iframe id="reportFrame" class="report-frame" title="日报预览"></iframe>
+        </section>
+      </section>
+    </main>
+    <script src="/app.js"></script>
+  </body>
+</html>

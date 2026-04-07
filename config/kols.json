@@ -1,0 +1,165 @@
+{
+  "_comment": "AI 领域 Top20 KOL 追踪列表。weight 为影响力权重(1-10)，用于信息价值排序。",
+  "kols": [
+    {
+      "username": "sama",
+      "displayName": "Sam Altman",
+      "title": "OpenAI CEO",
+      "weight": 10,
+      "tags": ["OpenAI", "AGI", "创业", "政策"],
+      "enabled": true
+    },
+    {
+      "username": "elonmusk",
+      "displayName": "Elon Musk",
+      "title": "xAI / Tesla / SpaceX CEO",
+      "weight": 10,
+      "tags": ["xAI", "Grok", "自动驾驶", "机器人"],
+      "enabled": true
+    },
+    {
+      "username": "ylecun",
+      "displayName": "Yann LeCun",
+      "title": "Meta 首席AI科学家 / 图灵奖得主",
+      "weight": 9,
+      "tags": ["Meta AI", "学术", "开源", "LLM批评"],
+      "enabled": true
+    },
+    {
+      "username": "AndrewYNg",
+      "displayName": "Andrew Ng",
+      "title": "AI Fund / DeepLearning.AI 创始人",
+      "weight": 9,
+      "tags": ["AI教育", "创业", "应用AI", "投资"],
+      "enabled": true
+    },
+    {
+      "username": "demishassabis",
+      "displayName": "Demis Hassabis",
+      "title": "Google DeepMind CEO",
+      "weight": 9,
+      "tags": ["DeepMind", "科学AI", "AlphaFold", "AGI"],
+      "enabled": true
+    },
+    {
+      "username": "karpathy",
+      "displayName": "Andrej Karpathy",
+      "title": "前OpenAI/Tesla，AI教育者",
+      "weight": 9,
+      "tags": ["技术深度", "LLM", "教育", "开源"],
+      "enabled": true
+    },
+    {
+      "username": "GaryMarcus",
+      "displayName": "Gary Marcus",
+      "title": "AI研究员 / 批评者",
+      "weight": 7,
+      "tags": ["AI批评", "安全", "学术", "媒体"],
+      "enabled": true
+    },
+    {
+      "username": "emollick",
+      "displayName": "Ethan Mollick",
+      "title": "沃顿商学院教授，AI应用研究者",
+      "weight": 8,
+      "tags": ["AI应用", "商业", "教育", "实验"],
+      "enabled": true
+    },
+    {
+      "username": "benedictevans",
+      "displayName": "Benedict Evans",
+      "title": "科技分析师",
+      "weight": 8,
+      "tags": ["科技趋势", "商业分析", "投资视角"],
+      "enabled": true
+    },
+    {
+      "username": "fchollet",
+      "displayName": "François Chollet",
+      "title": "Keras 作者 / Google AI 研究员",
+      "weight": 8,
+      "tags": ["技术深度", "Keras", "AI推理", "基准测试"],
+      "enabled": true
+    },
+    {
+      "username": "ilyasut",
+      "displayName": "Ilya Sutskever",
+      "title": "Safe Superintelligence 联合创始人",
+      "weight": 10,
+      "tags": ["AGI", "安全", "基础模型"],
+      "enabled": true
+    },
+    {
+      "username": "satyanadella",
+      "displayName": "Satya Nadella",
+      "title": "Microsoft CEO",
+      "weight": 9,
+      "tags": ["Copilot", "云计算", "企业AI"],
+      "enabled": true
+    },
+    {
+      "username": "sundarpichai",
+      "displayName": "Sundar Pichai",
+      "title": "Google CEO",
+      "weight": 9,
+      "tags": ["Gemini", "搜索", "产品化"],
+      "enabled": true
+    },
+    {
+      "username": "mustafasuleyman",
+      "displayName": "Mustafa Suleyman",
+      "title": "Microsoft AI CEO",
+      "weight": 9,
+      "tags": ["AI助手", "产品战略", "安全"],
+      "enabled": true
+    },
+    {
+      "username": "gdb",
+      "displayName": "David Sacks",
+      "title": "Craft Ventures 合伙人",
+      "weight": 7,
+      "tags": ["投资", "创业", "AI应用"],
+      "enabled": true
+    },
+    {
+      "username": "nvakowal",
+      "displayName": "Noam Brown",
+      "title": "OpenAI 研究员",
+      "weight": 7,
+      "tags": ["推理", "强化学习", "研究前沿"],
+      "enabled": true
+    },
+    {
+      "username": "hwchung27",
+      "displayName": "Hyung Won Chung",
+      "title": "OpenAI 研究员",
+      "weight": 7,
+      "tags": ["模型评测", "研究", "训练方法"],
+      "enabled": true
+    },
+    {
+      "username": "paulg",
+      "displayName": "Paul Graham",
+      "title": "Y Combinator 联合创始人",
+      "weight": 8,
+      "tags": ["创业", "投资", "产品思维"],
+      "enabled": true
+    },
+    {
+      "username": "reidhoffman",
+      "displayName": "Reid Hoffman",
+      "title": "Greylock 合伙人 / LinkedIn 联合创始人",
+      "weight": 8,
+      "tags": ["投资", "AI创业", "企业应用"],
+      "enabled": true
+    },
+    {
+      "username": "Altimor",
+      "displayName": "Ege Erdil",
+      "title": "Epoch AI 研究员",
+      "weight": 6,
+      "tags": ["算力趋势", "AI经济学", "预测"],
+      "enabled": true
+    }
+  ]
+}
